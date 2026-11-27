@@ -1,1 +1,2 @@
 nli_model: "dleemiller/finecat-nli-dbv3-l"
+embedding_model: "infgrad/Jasper-Token-Compression-600M"
