@@ -6,3 +6,7 @@ numpy
 pandas
 pyarrow
 datasets
+sentencepiece
+pyyaml
+huggingface-hub
+sentence-transformers

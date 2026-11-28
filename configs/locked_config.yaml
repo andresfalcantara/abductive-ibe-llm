@@ -1,2 +1,5 @@
 nli_model: "dleemiller/finecat-nli-dbv3-l"
+nli_revision: "64fbf58e424b4b6e3e990f0220cdb9749be2821e" #27/11/2026
 embedding_model: "infgrad/Jasper-Token-Compression-600M"
+embedding_revision: "e1373068c35fba2a37568da4eb4105377e17eae9" #27/11/2026
+embedding_compression_ratio: 0.3333
