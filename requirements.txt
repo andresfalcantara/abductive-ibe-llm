@@ -10,3 +10,5 @@ sentencepiece
 pyyaml
 huggingface-hub
 sentence-transformers
+pytest
+pqdm
